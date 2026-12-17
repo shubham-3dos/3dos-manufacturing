@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="icon" href="{{ '/assets/3dos-icon.png' | relative_url }}">
+<style>
+:root{--ink:#121a2e;--ink2:#465070;--line:#dfe4ee;--blue:#1d3fb5;--tint:#eef2fc}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+header{border-bottom:1px solid var(--line)}
+.bar{max-width:860px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;gap:12px}
+.bar img{width:32px;height:32px;border-radius:6px}
+.bar strong{font-size:17px}
+.bar a{margin-left:auto;color:var(--blue);text-decoration:none;font-weight:600}
+main{max-width:860px;margin:0 auto;padding:8px 24px 64px}
+h1{font-size:32px;line-height:1.2;margin:32px 0 8px}
+h2{font-size:22px;margin:40px 0 12px;padding-top:8px;border-top:1px solid var(--line)}
+a{color:var(--blue)}
+code{background:var(--tint);padding:2px 6px;border-radius:4px;font-size:.92em}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--tint)}
+footer{border-top:1px solid var(--line);color:var(--ink2);font-size:14px}
+footer div{max-width:860px;margin:0 auto;padding:20px 24px}
+</style>
+</head>
+<body>
+<header><div class="bar"><img src="{{ '/assets/3dos-icon.png' | relative_url }}" alt=""><strong>3DOS Manufacturing</strong><a href="https://3dos.io">3dos.io</a></div></header>
+<main>{{ content }}</main>
+<footer><div>© 3DOS · <a href="https://3dos.io/legal/privacy-policy">Privacy policy</a> · <a href="https://3dos.io/legal/terms-and-conditions">Terms</a> · <a href="mailto:dev@3dos.io">dev@3dos.io</a></div></footer>
+</body>
+</html>
