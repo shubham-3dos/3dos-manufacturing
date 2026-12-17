@@ -1,4 +1,4 @@
 title: 3DOS Manufacturing connector
 description: Instant prices for 3D-printed parts in Claude, ChatGPT and other AI assistants.
 markdown: kramdown
-exclude: [LICENSE]
+exclude: [LICENSE, directory-submission.md]
